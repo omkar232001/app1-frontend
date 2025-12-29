@@ -1,0 +1,10 @@
+<p style="text-align: center">Welcome to our website</p>
+<h1 style="text-align: center">Hello {{ msg }}</h1>
+<div style="text-align: center">
+  <input type="text" placeholder="First Name" [(ngModel)]="a" />
+  <br /><br />
+  <input type="text" placeholder="Last Name" [(ngModel)]="b" />
+  <br /><br />
+  <input type="button" value="Submit" (click)="addmsg()" />
+</div>
+

@@ -1,0 +1,30 @@
+<p>spring-boot-applicationpro works!</p>
+
+<div>
+    <input type="text" [(ngModel)]="requ.name"/>
+     <div style="margin-bottom: 15px">
+    <input type="button" (click)="postAddEmp()" value="Add Employees" />
+  </div>
+</div>
+
+<div>
+<div><h1>Welcome to SpringBoot</h1></div>
+<div style="margin-bottom: 15px">
+    <input type="button" (click)="getme()" value="Load Employees" />
+  </div>
+  <table border="1">
+    <thead>
+      <tr>
+        <td>Id</td>
+        <td>Name</td>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor='let e of empSpring'>
+        <td>{{ e.id }}</td>
+        <td>{{ e.name }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+

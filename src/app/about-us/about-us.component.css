@@ -1,0 +1,17 @@
+.emp-table {
+  width: 70%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.emp-table th,
+.emp-table td {
+  border: 2px solid #000;
+  padding: 10px;
+  text-align: center;
+}
+
+.emp-table th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
