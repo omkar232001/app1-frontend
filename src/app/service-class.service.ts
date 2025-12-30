@@ -8,16 +8,16 @@ import { RequestBody } from './request-body';
   providedIn: 'root'
 })
 export class ServiceClassService {
-private urigetAll='http://localhost:8081/';
-private uripost='http://localhost:8081/';
-
+// private urigetAll='http://localhost:8081/';
+// private uripost='http://localhost:8081/';
+private baseUrl = environment.apiUrl;
   constructor(private http:HttpClient) { }
   getAll(): Observable<EmployeesSpring[]>{
-  return this.http.get<EmployeesSpring[]>(this.urigetAll);
+  return this.http.get<EmployeesSpring[]>(this.baseUrl);
   }
 
   postAdd(req:RequestBody): Observable<EmployeesSpring>{
-  return this.http.post<EmployeesSpring>(this.uripost,req);
+  return this.http.post<EmployeesSpring>(this.baseUrl,req);
   }
   
 }
